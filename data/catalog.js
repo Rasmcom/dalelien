@@ -1,8 +1,8 @@
 window.IEN_CATALOG = {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2026-11-29T08:40:43.126Z",
-  "lastSync": "2026-11-29T08:40:43.126Z",
+  "lastAttempt": "2026-11-30T09:48:16.297Z",
+  "lastSync": "2026-11-30T09:48:16.297Z",
   "syncStatus": "ok",
   "categoryCount": 41,
   "syncedCategoryCount": 41,
