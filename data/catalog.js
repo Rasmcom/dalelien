@@ -1,8 +1,8 @@
 window.IEN_CATALOG = {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2026-11-30T09:48:16.297Z",
-  "lastSync": "2026-11-30T09:48:16.297Z",
+  "lastAttempt": "2026-12-01T17:19:18.620Z",
+  "lastSync": "2026-12-01T17:19:18.620Z",
   "syncStatus": "ok",
   "categoryCount": 41,
   "syncedCategoryCount": 41,
@@ -882,6 +882,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
+      "sourceId": 12861,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع التاسع - الفصل الدراسي الثاني - سفراء الاستدامة والوعي البيئي",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-22weekbroadcast-711.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
       "sourceId": 12769,
       "categoryId": 711,
       "contentType": "period",
@@ -943,6 +959,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-13weekbroadcast-711.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
+      "sourceId": 12860,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثامن - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-21weekbroadcast-711.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
@@ -1087,6 +1119,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-14weekbroadcast-711.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
+      "sourceId": 12859,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع السابع - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-20weekbroadcast-711.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
@@ -2402,6 +2450,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
+      "sourceId": 12868,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع التاسع - الفصل الدراسي الثاني - سفراء الاستدامة والوعي البيئي",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-22weekbroadcast-712.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
       "sourceId": 12770,
       "categoryId": 712,
       "contentType": "period",
@@ -2463,6 +2527,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-13weekbroadcast-712.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
+      "sourceId": 12867,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثامن - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-21weekbroadcast-712.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
@@ -2607,6 +2687,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-14weekbroadcast-712.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
+      "sourceId": 12866,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع السابع - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-20weekbroadcast-712.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
@@ -3890,6 +3986,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
+      "sourceId": 12875,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع التاسع - الفصل الدراسي الثاني - سفراء الاستدامة والوعي البيئي",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-22weekbroadcast-713.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
       "sourceId": 12771,
       "categoryId": 713,
       "contentType": "period",
@@ -3951,6 +4063,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-13weekbroadcast-713.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
+      "sourceId": 12874,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثامن - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-21weekbroadcast-713.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
@@ -4095,6 +4223,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-14weekbroadcast-713.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
+      "sourceId": 12873,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع السابع - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-20weekbroadcast-713.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
@@ -5378,6 +5522,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
+      "sourceId": 12882,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع التاسع - الفصل الدراسي الثاني - سفراء الاستدامة والوعي البيئي",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-22weekbroadcast-714.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
       "sourceId": 12772,
       "categoryId": 714,
       "contentType": "period",
@@ -5439,6 +5599,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-13weekbroadcast-714.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
+      "sourceId": 12881,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثامن - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-21weekbroadcast-714.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
@@ -5583,6 +5759,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-14weekbroadcast-714.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
+      "sourceId": 12880,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع السابع - الفصل الدراسي الثاني - الإرث والأمجاد",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-20weekbroadcast-714.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
