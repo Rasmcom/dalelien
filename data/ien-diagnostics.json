@@ -1,11 +1,11 @@
 {
-  "attemptedAt": "2026-12-02T22:39:49.594Z",
+  "attemptedAt": "2026-12-04T01:57:30.491Z",
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
   "status": "ok",
-  "totalPdfGuides": 391,
-  "occasionPdfGuides": 22,
-  "extracurricularPdfGuides": 180,
+  "totalPdfGuides": 407,
+  "occasionPdfGuides": 26,
+  "extracurricularPdfGuides": 192,
   "competitionPdfGuides": 5,
   "succeeded": [
     {
@@ -130,43 +130,43 @@
     },
     {
       "categoryId": 621,
-      "rawCount": 5,
-      "pdfCount": 5
+      "rawCount": 6,
+      "pdfCount": 6
     },
     {
       "categoryId": 622,
+      "rawCount": 6,
+      "pdfCount": 6
+    },
+    {
+      "categoryId": 623,
       "rawCount": 5,
       "pdfCount": 5
     },
     {
-      "categoryId": 623,
-      "rawCount": 4,
-      "pdfCount": 4
-    },
-    {
       "categoryId": 624,
-      "rawCount": 4,
-      "pdfCount": 4
+      "rawCount": 5,
+      "pdfCount": 5
     },
     {
       "categoryId": 711,
-      "rawCount": 22,
-      "pdfCount": 22
+      "rawCount": 25,
+      "pdfCount": 25
     },
     {
       "categoryId": 712,
-      "rawCount": 22,
-      "pdfCount": 22
+      "rawCount": 25,
+      "pdfCount": 25
     },
     {
       "categoryId": 713,
-      "rawCount": 22,
-      "pdfCount": 22
+      "rawCount": 25,
+      "pdfCount": 25
     },
     {
       "categoryId": 714,
-      "rawCount": 22,
-      "pdfCount": 22
+      "rawCount": 25,
+      "pdfCount": 25
     },
     {
       "categoryId": 721,

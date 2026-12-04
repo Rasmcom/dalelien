@@ -1,8 +1,8 @@
 window.IEN_CATALOG = {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2026-12-02T22:39:49.594Z",
-  "lastSync": "2026-12-02T22:39:49.594Z",
+  "lastAttempt": "2026-12-04T01:57:30.491Z",
+  "lastSync": "2026-12-04T01:57:30.491Z",
   "syncStatus": "ok",
   "categoryCount": 41,
   "syncedCategoryCount": 41,
@@ -770,6 +770,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/611"
     },
     {
+      "sourceId": 12330,
+      "categoryId": 621,
+      "contentType": "occasion",
+      "title": "اليوم الدولي للتعليم",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الأيام والمناسبات",
+      "period": null,
+      "periodId": null,
+      "occasion": "الأيام العالمية",
+      "occasionId": 62,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/internationaleducationday-621.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/621"
+    },
+    {
       "sourceId": 11242,
       "categoryId": 621,
       "contentType": "occasion",
@@ -1026,6 +1042,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
+      "sourceId": 12900,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثاني عشر - الفصل الدراسي الثاني - كن واعيًا",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-25weekbroadcast-711.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
       "sourceId": 12798,
       "categoryId": 711,
       "contentType": "period",
@@ -1039,6 +1071,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-12weekbroadcast-711.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
+      "sourceId": 12896,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الحادي عشر - الفصل الدراسي الثاني - مهارات المسقبل",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-24weekbroadcast-711.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
@@ -1183,6 +1231,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-16weekbroadcast-711.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
+      "sourceId": 12862,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع العاشر - الفصل الدراسي الثاني - صحتي مسؤوليتي",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-23weekbroadcast-711.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
@@ -2338,6 +2402,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/612"
     },
     {
+      "sourceId": 12331,
+      "categoryId": 622,
+      "contentType": "occasion",
+      "title": "اليوم الدولي للتعليم",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الأيام والمناسبات",
+      "period": null,
+      "periodId": null,
+      "occasion": "الأيام العالمية",
+      "occasionId": 62,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/internationaleducationday-622.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/622"
+    },
+    {
       "sourceId": 11243,
       "categoryId": 622,
       "contentType": "occasion",
@@ -2594,6 +2674,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
+      "sourceId": 12901,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثاني عشر - الفصل الدراسي الثاني - كن واعيًا",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-25weekbroadcast-712.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
       "sourceId": 12799,
       "categoryId": 712,
       "contentType": "period",
@@ -2607,6 +2703,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-12weekbroadcast-712.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
+      "sourceId": 12897,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الحادي عشر - الفصل الدراسي الثاني - مهارات المسقبل",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-24weekbroadcast-712.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
@@ -2751,6 +2863,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-16weekbroadcast-712.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
+      "sourceId": 12869,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع العاشر - الفصل الدراسي الثاني - صحتي مسؤوليتي",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-23weekbroadcast-712.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
@@ -3890,6 +4018,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/613"
     },
     {
+      "sourceId": 12332,
+      "categoryId": 623,
+      "contentType": "occasion",
+      "title": "اليوم الدولي للتعليم",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الأيام والمناسبات",
+      "period": null,
+      "periodId": null,
+      "occasion": "الأيام العالمية",
+      "occasionId": 62,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/internationaleducationday-623.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/623"
+    },
+    {
       "sourceId": 11244,
       "categoryId": 623,
       "contentType": "occasion",
@@ -4130,6 +4274,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
+      "sourceId": 12902,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثاني عشر - الفصل الدراسي الثاني - كن واعيًا",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-25weekbroadcast-713.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
       "sourceId": 12800,
       "categoryId": 713,
       "contentType": "period",
@@ -4143,6 +4303,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-12weekbroadcast-713.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
+      "sourceId": 12898,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الحادي عشر - الفصل الدراسي الثاني - مهارات المسقبل",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-24weekbroadcast-713.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
@@ -4287,6 +4463,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-16weekbroadcast-713.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
+      "sourceId": 12876,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع العاشر - الفصل الدراسي الثاني - صحتي مسؤوليتي",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-23weekbroadcast-713.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
@@ -5426,6 +5618,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/614"
     },
     {
+      "sourceId": 12333,
+      "categoryId": 624,
+      "contentType": "occasion",
+      "title": "اليوم الدولي للتعليم",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الأيام والمناسبات",
+      "period": null,
+      "periodId": null,
+      "occasion": "الأيام العالمية",
+      "occasionId": 62,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/internationaleducationday-624.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/624"
+    },
+    {
       "sourceId": 11245,
       "categoryId": 624,
       "contentType": "occasion",
@@ -5666,6 +5874,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
+      "sourceId": 12903,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الثاني عشر - الفصل الدراسي الثاني - كن واعيًا",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-25weekbroadcast-714.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
       "sourceId": 12801,
       "categoryId": 714,
       "contentType": "period",
@@ -5679,6 +5903,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-12weekbroadcast-714.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
+      "sourceId": 12899,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع الحادي عشر - الفصل الدراسي الثاني - مهارات المسقبل",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-24weekbroadcast-714.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
@@ -5823,6 +6063,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-16weekbroadcast-714.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
+      "sourceId": 12883,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "إذاعة الأسبوع العاشر - الفصل الدراسي الثاني - صحتي مسؤوليتي",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-23weekbroadcast-714.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
