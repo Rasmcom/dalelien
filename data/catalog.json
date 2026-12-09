@@ -1,8 +1,8 @@
 {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2026-12-08T11:49:29.699Z",
-  "lastSync": "2026-12-08T11:49:29.699Z",
+  "lastAttempt": "2026-12-09T12:40:33.835Z",
+  "lastSync": "2026-12-09T12:40:33.835Z",
   "syncStatus": "ok",
   "categoryCount": 41,
   "syncedCategoryCount": 41,
