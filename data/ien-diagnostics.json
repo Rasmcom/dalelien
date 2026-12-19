@@ -1,18 +1,13 @@
 {
-  "attemptedAt": "2026-12-17T07:11:30.248Z",
+  "attemptedAt": "2026-12-19T06:07:29.045Z",
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
   "status": "partial",
-  "totalPdfGuides": 431,
+  "totalPdfGuides": 435,
   "occasionPdfGuides": 26,
-  "extracurricularPdfGuides": 216,
+  "extracurricularPdfGuides": 220,
   "competitionPdfGuides": 5,
   "succeeded": [
-    {
-      "categoryId": 111,
-      "rawCount": 10,
-      "pdfCount": 10
-    },
     {
       "categoryId": 113,
       "rawCount": 10,
@@ -145,23 +140,23 @@
     },
     {
       "categoryId": 711,
-      "rawCount": 25,
-      "pdfCount": 25
+      "rawCount": 26,
+      "pdfCount": 26
     },
     {
       "categoryId": 712,
-      "rawCount": 25,
-      "pdfCount": 25
+      "rawCount": 26,
+      "pdfCount": 26
     },
     {
       "categoryId": 713,
-      "rawCount": 25,
-      "pdfCount": 25
+      "rawCount": 26,
+      "pdfCount": 26
     },
     {
       "categoryId": 714,
-      "rawCount": 25,
-      "pdfCount": 25
+      "rawCount": 26,
+      "pdfCount": 26
     },
     {
       "categoryId": 721,
@@ -210,6 +205,10 @@
     }
   ],
   "failed": [
+    {
+      "categoryId": 111,
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "categoryId": 112,
       "error": "The operation was aborted due to timeout"

@@ -1,12 +1,12 @@
 window.IEN_CATALOG = {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2026-12-17T07:11:30.248Z",
+  "lastAttempt": "2026-12-19T06:07:29.045Z",
   "lastSync": "2026-12-16T12:19:06.452Z",
   "syncStatus": "partial",
   "categoryCount": 41,
-  "syncedCategoryCount": 40,
-  "failedCategoryCount": 1,
+  "syncedCategoryCount": 39,
+  "failedCategoryCount": 2,
   "occasionGroups": [
     {
       "id": 61,
@@ -1263,6 +1263,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-10weekbroadcast-711.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
+    },
+    {
+      "sourceId": 12940,
+      "categoryId": 711,
+      "contentType": "period",
+      "title": "يوم الاعتزاز بالجندي -يامال العز",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/soldierappreciationdayweekbroadcast-711.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/711"
     },
     {
@@ -2994,6 +3010,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
     },
     {
+      "sourceId": 12941,
+      "categoryId": 712,
+      "contentType": "period",
+      "title": "يوم الاعتزاز بالجندي -يامال العز",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/soldierappreciationdayweekbroadcast-712.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/712"
+    },
+    {
       "sourceId": 12660,
       "categoryId": 722,
       "contentType": "period",
@@ -4690,6 +4722,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
     },
     {
+      "sourceId": 12942,
+      "categoryId": 713,
+      "contentType": "period",
+      "title": "يوم الاعتزاز بالجندي -يامال العز",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/soldierappreciationdayweekbroadcast-713.pdf",
+      "thumbnail": null,
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/713"
+    },
+    {
       "sourceId": 12661,
       "categoryId": 723,
       "contentType": "period",
@@ -6383,6 +6431,22 @@ window.IEN_CATALOG = {
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-10weekbroadcast-714.pdf",
       "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
+    },
+    {
+      "sourceId": 12943,
+      "categoryId": 714,
+      "contentType": "period",
+      "title": "يوم الاعتزاز بالجندي -يامال العز",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "الحضور والاصطفاف الصباحي",
+      "periodId": 71,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/soldierappreciationdayweekbroadcast-714.pdf",
+      "thumbnail": null,
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/714"
     },
     {
