@@ -1,12 +1,12 @@
 window.IEN_CATALOG = {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2026-12-30T07:51:13.694Z",
+  "lastAttempt": "2026-12-31T07:54:30.943Z",
   "lastSync": "2026-12-30T07:51:13.694Z",
-  "syncStatus": "ok",
+  "syncStatus": "partial",
   "categoryCount": 41,
-  "syncedCategoryCount": 41,
-  "failedCategoryCount": 0,
+  "syncedCategoryCount": 39,
+  "failedCategoryCount": 2,
   "occasionGroups": [
     {
       "id": 61,
@@ -1358,6 +1358,22 @@ window.IEN_CATALOG = {
       "occasion": null,
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-19weekpraying-731.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/731"
+    },
+    {
+      "sourceId": 12944,
+      "categoryId": 731,
+      "contentType": "period",
+      "title": "الأسبوع الثالث عشر - الفصل الدراسي الثاني",
+      "stage": "الأولية",
+      "stageId": "lower",
+      "field": "الفترات اللاصفية",
+      "period": "صلاة الظهر والمناوبة",
+      "periodId": 73,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-29weekpraying-731.pdf",
       "thumbnail": "1",
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/731"
     },
@@ -3106,6 +3122,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/732"
     },
     {
+      "sourceId": 12945,
+      "categoryId": 732,
+      "contentType": "period",
+      "title": "الأسبوع الثالث عشر - الفصل الدراسي الثاني",
+      "stage": "العليا",
+      "stageId": "upper",
+      "field": "الفترات اللاصفية",
+      "period": "صلاة الظهر والمناوبة",
+      "periodId": 73,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-29weekpraying-732.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/732"
+    },
+    {
       "sourceId": 12909,
       "categoryId": 732,
       "contentType": "period",
@@ -4818,6 +4850,22 @@ window.IEN_CATALOG = {
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/733"
     },
     {
+      "sourceId": 12946,
+      "categoryId": 733,
+      "contentType": "period",
+      "title": "الأسبوع الثالث عشر - الفصل الدراسي الثاني",
+      "stage": "المتوسطة",
+      "stageId": "middle",
+      "field": "الفترات اللاصفية",
+      "period": "صلاة الظهر والمناوبة",
+      "periodId": 73,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-29weekpraying-733.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/733"
+    },
+    {
       "sourceId": 12910,
       "categoryId": 733,
       "contentType": "period",
@@ -6526,6 +6574,22 @@ window.IEN_CATALOG = {
       "occasion": null,
       "occasionId": null,
       "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-19weekpraying-734.pdf",
+      "thumbnail": "1",
+      "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/734"
+    },
+    {
+      "sourceId": 12947,
+      "categoryId": 734,
+      "contentType": "period",
+      "title": "الأسبوع الثالث عشر - الفصل الدراسي الثاني",
+      "stage": "الثانوية",
+      "stageId": "secondary",
+      "field": "الفترات اللاصفية",
+      "period": "صلاة الظهر والمناوبة",
+      "periodId": 73,
+      "occasion": null,
+      "occasionId": null,
+      "pdfUrl": "https://iencontent.ien.edu.sa/books/1448-29weekpraying-734.pdf",
       "thumbnail": "1",
       "sourceUrl": "https://www.ien.edu.sa/?choice=2#/generalactivitiespackages/734"
     },
