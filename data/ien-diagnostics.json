@@ -1,13 +1,23 @@
 {
-  "attemptedAt": "2026-12-31T07:54:30.943Z",
+  "attemptedAt": "2027-01-01T08:08:14.276Z",
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "status": "partial",
+  "status": "ok",
   "totalPdfGuides": 439,
   "occasionPdfGuides": 26,
   "extracurricularPdfGuides": 224,
   "competitionPdfGuides": 5,
   "succeeded": [
+    {
+      "categoryId": 111,
+      "rawCount": 10,
+      "pdfCount": 10
+    },
+    {
+      "categoryId": 112,
+      "rawCount": 10,
+      "pdfCount": 10
+    },
     {
       "categoryId": 113,
       "rawCount": 10,
@@ -204,14 +214,5 @@
       "pdfCount": 5
     }
   ],
-  "failed": [
-    {
-      "categoryId": 111,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "categoryId": 112,
-      "error": "The operation was aborted due to timeout"
-    }
-  ]
+  "failed": []
 }
