@@ -1,12 +1,12 @@
 {
   "source": "https://www.ien.edu.sa/?choice=2#/generalactivities/",
   "api": "https://www.ien.edu.sa/api/MediaContent/GetMediaContents",
-  "lastAttempt": "2027-01-01T08:08:14.276Z",
+  "lastAttempt": "2027-01-02T07:40:57.805Z",
   "lastSync": "2027-01-01T08:08:14.276Z",
-  "syncStatus": "ok",
+  "syncStatus": "partial",
   "categoryCount": 41,
-  "syncedCategoryCount": 41,
-  "failedCategoryCount": 0,
+  "syncedCategoryCount": 40,
+  "failedCategoryCount": 1,
   "occasionGroups": [
     {
       "id": 61,
